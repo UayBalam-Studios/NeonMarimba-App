@@ -1,30 +1,30 @@
-# This repository holds only the app's introduction. APKs go on the Releases page.
+# VibeLab export (guide v1.5, Step 7): local and build artifacts never committed
+/local.properties
+/build/
+/.gradle/
+/.cxx/
+/launcher/build/
+/launcher/.gradle/
+/launcher/.cxx/
+/unityLibrary/build/
+/unityLibrary/.gradle/
+/unityLibrary/.cxx/
+/unityLibrary/symbols/
+/unityLibrary/xrmanifest.androidlib/build/
+/unityLibrary/xrmanifest.androidlib/.gradle/
+/unityLibrary/xrmanifest.androidlib/.cxx/
+/shared/build/
+/shared/.gradle/
+/shared/.cxx/
+/*_BurstDebugInformation_DoNotShip/
+*.apk
 
-# Secrets and signing files
+# Secrets and signing keys
 .env
 .env.*
-*.jks
 *.keystore
+*.jks
 *.p12
+*.pfx
 *.pem
-*.key
-local.properties
-google-services.json
-
-# Builds
-*.apk
 *.aab
-*.idsig
-build/
-
-# Internal notes and tool settings
-/docs/
-/CLAUDE.md
-/PICO-*.AGENTS.md
-/.claude/
-/.mcp.json
-
-# Logs and system files
-*.log
-.DS_Store
-Thumbs.db
