@@ -1,6 +1,6 @@
 # Neon Marimba
 
-A VR marimba for PICO Swan. Stand at a full-size, accurately tuned Chiapas marimba, play it with two tracked mallets, and watch every note light up a neon world set in Chiapas, Mexico.
+A VR marimba made for PICO Vibe Lab. Stand at a full-size, accurately tuned Chiapas marimba, play it with two tracked mallets, and watch every note light up a neon world set in Chiapas, Mexico.
 
 **[Download the latest APK](https://github.com/UayBalam-Studios/NeonMarimba-App/releases/latest)**
 
